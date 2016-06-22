@@ -1,0 +1,18 @@
+# Preconfiguration
+
+The developer should install nodejs which will have the required tools to run unit tests.
+
+# Testing Framework
+
+We will use Karma/Jasmine and PhantomJS has base testing tools
+
+npm install karma karma-jasmine jasmine-core karma-chrome-launcher --save-dev
+npm install -g karma-cli
+npm install requirejs
+npm install phantomjs-prebuilt --save-dev
+
+
+karma start
+
+
+
