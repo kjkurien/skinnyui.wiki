@@ -15,7 +15,9 @@ npm install karma-spec-reporter --save-dev
 
 ````
 
+Finally 
+````
 karma start
-
+````
 
 
