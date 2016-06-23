@@ -12,6 +12,7 @@ npm install -g karma-cli
 npm install requirejs
 npm install phantomjs-prebuilt --save-dev
 npm install karma-spec-reporter --save-dev
+npm install karma-eslint --save-dev
 
 ````
 
